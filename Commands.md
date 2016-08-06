@@ -71,3 +71,16 @@
 *     mobs [范围]: 杀死所有范围内的怪物
 *     <实体名> [范围]: 移除范围内指定实体
 * eg: /noppes slay pig cow items 60 (移除60格方块内的所有猪牛凋落物)
+
+## Clone 克隆
+>     List <tab>: Gives a list of server sided clones from given tab
+>     Add <npc> <tab> [clonedname]: Clones nearby npc into the given tab
+>     Del <name> <tab>: Removes cloned entity/npc from given tab
+>     Spawn <name> <tab> [[world:]x,y,z] [newname]: Spawns given entity from tab. The world variable is for in which dimension (0:overworld, 1:nether, -1:end) if none is given it will spawn in player/commandblocks dimension.
+> eg: /noppes clone spawn somename 0 50,50,50
+
+*     List <tag>: 通过TAG获取服务端克隆NPC列表
+*     Add <npc> <tag> [克隆名]: 克隆附近的npc到指定标签
+*     Del <name> <tag>: 从指定标签移除附近的npc
+*     Spawn <name> <tag> [[world:]x,y,z] [新名称]: 从标签生成一个NPC. The world variable is for in which dimension (0:overworld, 1:nether, -1:end) if none is given it will spawn in player/commandblocks dimension.
+* eg: /noppes clone spawn somename 0 50,50,50
