@@ -5,6 +5,36 @@
 > For command parameters inbetween <> are mandatory, parameters inbetween [ ] are optional.
 
 命令参数中, <>为必填项, []则为可选项.
+命令默认不加/
 
 ## Help 帮助
+>     <command>: Show information about the command
+> eg: /noppes help faction
+* <命令>: 显示命令详情(帮助)
+* 例如: /noppes help <想查看帮助的子命令>
 
+## Script 脚本
+>     Reload: reloads script from <yourworld>/customnpcs/scripts
+> eg: /noppes script reload
+
+* Reload: 从"<存档>/customnpcs/scripts"重载脚本
+* 例如: /noppes script reload
+
+## Config 配置
+>     Guns [true/false] : Enable/Disable guns shooting
+>     Freezenpcs [true/false] : Freezes/Unfreezes npcs
+>     Vinegrowth [true/false] : Enable/Disable vines growing
+>     LeavesDecay [true/false] : Enable/Disable leaves automatically dissapearing
+>     Chunkloaders [number] : Set how many chunkloader jobs can be active at one time (Default: 20)
+>     Icemelts [true/false/semi] : Enable/Disable ice turning into water when near a light source
+>     Font [type] [size] : Changes the minecraft font used in dialogs. Default font size is 18. Want to use the minecraft font, simply use ‘/noppes config font minecraft’
+> eg: /noppes config icemelts false
+
+* Guns [true/false] : 启用/停用枪支(是否能射击)
+* Freezenpcs [true/false] : 冻结/解冻NPC
+* Vinegrowth [true/false] : 允许/禁止藤蔓生长
+* LeavesDecay [true/false]: 启用/禁用树叶自动消失
+* Chunkloaders [序号] : 设置区块加载者(职业)活动间隔(默认为: 20)(单位: s)
+* Icemelts [true/false/semi] : 如果附近有光源, 冰是否会变成水.
+* Font [字体] [大小] : 改变对话中的字体. 默认字体大小为18. 输入"/noppes config font minecraft"改回minecraft字体.
+* 例如: /noppes config icemelts false 这样旁边有光源(火把萤石)冰也不会化
