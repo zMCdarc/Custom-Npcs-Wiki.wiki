@@ -82,5 +82,40 @@
 *     List <tag>: 通过TAG获取服务端克隆NPC列表
 *     Add <npc> <tag> [克隆名]: 克隆附近的npc到指定标签
 *     Del <name> <tag>: 从指定标签移除附近的npc
-*     Spawn <name> <tag> [[world:]x,y,z] [新名称]: 从标签生成一个NPC. The world variable is for in which dimension (0:overworld, 1:nether, -1:end) if none is given it will spawn in player/commandblocks dimension.
-* eg: /noppes clone spawn somename 0 50,50,50
+*     Spawn <name> <tag> [[world:]x,y,z] [新名称]: 从标签生成一个NPC. 世界变量是在哪里生成 (0:全世界, 1:地狱, -1:末地) 如果未给出, 则自动生成在玩家所在世界.
+* 例子: /noppes clone spawn somename 0 50,50,50
+
+## Faction 派系
+>     Add <points>: Adds points to the player factionsdata
+>     Subtract <points>: Subtracts points to the player factionsdata
+>     Set <points>: Sets points to the player factionsdata
+>     Reset: Resets player to default faction points for given faction
+>     Drop: Removes the faction from the players factiondata
+> eg: /noppes faction PlayerName 1 add 100
+
+*     Add <点数>: 给玩家添加派系点数
+*     Subtract <点数>: 移除玩家指定数量派系点数
+*     Set <点数>: 设置玩家派系点数
+*     Reset: 重设玩家的派系点数为默认值
+*     Drop: 移除一个派系
+* 梨子: /noppes faction PlayerName 1 add 100 为玩家PlayerName在派系1中添加100派系点数
+
+## Quest 任务
+>     Start <player> <quest>: Starts quest for player with the given quest id
+>     Finish <player> <quest>: Set quest for player to finished/completed
+>     Stop <player> <quest>: Stops quest for player, this is for active quests
+>     Remove <player> <quest>: Removes quest from player this goes for active and finished quests
+
+*     Start <玩家> <任务ID>: 让玩家开始指定任务
+*     Finish <玩家> <任务ID>: 设置玩家是否已经完成一个任务了
+*     Stop <玩家> <任务ID>: 停止玩家正在进行的任务
+*     Remove <玩家> <任务ID>: 移除玩家正在进行/已完成的任务
+
+## Dialog 对话
+>     Read <player> <dialog>: Sets the dialog for the player as read with given dialog id
+>     Unread <player> <dialog>: Sets the dialog for the player as unread
+>     Reload: Reloads all dialogs from your world folder, incase you edited them outside of the game
+
+*     Read <玩家> <对话id>: 为玩家设置指定id对话为已阅
+*     Unread <玩家r> <对话id>: 为玩家设置指定id对话为未读
+*     Reload: 从世界文件夹中重载所有对话. 这样就可以更加方便地在游戏外编辑了.
