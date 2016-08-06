@@ -38,3 +38,21 @@
 * Icemelts [true/false/semi] : 如果附近有光源, 冰是否会变成水.
 * Font [字体] [大小] : 改变对话中的字体. 默认字体大小为18. 输入"/noppes config font minecraft"改回minecraft字体.
 * 例如: /noppes config icemelts false 这样旁边有光源(火把萤石)冰也不会化
+
+## NPC
+>     Home [x] [y] [z]: Sets the home of the npc to players current position
+>     Create: Creates and npc at the place you are standing
+>     Delete: Deletes the npc
+>     Visible : Makes an npc visible or invisible
+>     Owner [player]: When a name is given it sets the owner of that follower/companion to the player
+>     Name : Changes the npcs name
+> eg: /noppes npc SomeNPCName create
+
+* Home [x] [y] [z] : 将NPC的老家(重生点)设置在玩家位置
+* Create: 在你站着的地方创建一个NPC
+* Delete: 删除NPC
+* Visible : NPC是否可见
+* Owner [玩家]: 设置随从/同伴的主人
+* Name : 更改NPC名称
+* 例如: /noppes npc SomeNPCName create 即可创建一个NPC叫做"SomeNPCName"
+* x y z都是坐标. 按F3可查看.
