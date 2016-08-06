@@ -56,3 +56,18 @@
 * Name : 更改NPC名称
 * 例如: /noppes npc SomeNPCName create 即可创建一个NPC叫做"SomeNPCName"
 * x y z都是坐标. 按F3可查看.
+
+## Slay 击杀
+>     all [range]: Removes all nearby entities except npcs within optional range.
+>     items [range]: Removes all nearby dropped items
+>     animals [range]: Removes nearby animals
+>     mobs [range]: Removes nearby monsters
+>     <entityname> [range]: Removes nearby <entityname>.
+> eg: /noppes slay pig cow items 60 (Removes all pigs, cows and dropped items within 60 blocks)
+
+*     all [范围]: 杀掉以玩家为中心的范围内所有不是npc的实体
+*     items [范围]: 移除范围内所有凋落物
+*     animals [范围]: 杀死所有范围内的动物
+*     mobs [范围]: 杀死所有范围内的怪物
+*     <实体名> [范围]: 移除范围内指定实体
+* eg: /noppes slay pig cow items 60 (移除60格方块内的所有猪牛凋落物)
